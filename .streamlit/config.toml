@@ -1,0 +1,11 @@
+# Tema aplikacije — svijetla (projektor/učionica), bakarna kao primarna boja.
+# Paleta (OKLCH → hex): primary oklch(0.59 0.17 45), ink oklch(0.24 0.015 49),
+# surface oklch(0.97 0.005 49), bg čista bijela.
+
+[theme]
+base = "light"
+primaryColor = "#C2551C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F4F1"
+textColor = "#2B2522"
+font = "sans serif"
